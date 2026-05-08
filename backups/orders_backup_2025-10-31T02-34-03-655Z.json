@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "690361dd614a49c8661c733e",
+    "user": "68fe1b1cf5788a62226ca5e9",
+    "firstName": "Anirban",
+    "lastName": "Mondal",
+    "phone": "07980647196",
+    "email": "mondalanirban728@gmail.com",
+    "address": "90/A Bidhanpally,Garia",
+    "city": "Kolkata",
+    "zipCode": "700084",
+    "paymentMethod": "cod",
+    "subtotal": 150,
+    "tax": 7.5,
+    "total": 157.5,
+    "paymentStatus": "pending",
+    "items": [
+      {
+        "name": "Desi Chowmein",
+        "price": 60,
+        "quantity": 1,
+        "imageUrl": "/uploads/DesiChowmein.png",
+        "_id": "690361dd614a49c8661c733f"
+      },
+      {
+        "name": "Fruit Smoothie Bowl",
+        "price": 90,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "690361dd614a49c8661c7340"
+      }
+    ],
+    "status": "outForDelivery",
+    "createdAt": "2025-10-30T13:02:21.438Z",
+    "updatedAt": "2025-10-31T02:31:03.069Z",
+    "__v": 0
+  },
+  {
+    "_id": "69036230c2103ad77ff3c42d",
+    "user": "68fe1b1cf5788a62226ca5e9",
+    "firstName": "Anirban",
+    "lastName": "Mondal",
+    "phone": "07980647196",
+    "email": "mondalanirban728@gmail.com",
+    "address": "90/A Bidhanpally,Garia",
+    "city": "Kolkata",
+    "zipCode": "700084",
+    "paymentMethod": "online",
+    "subtotal": 560,
+    "tax": 28,
+    "total": 588,
+    "paymentStatus": "pending",
+    "items": [
+      {
+        "name": " Banana Toast",
+        "price": 60,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c42e"
+      },
+      {
+        "name": "Bagel Smash",
+        "price": 80,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c42f"
+      },
+      {
+        "name": "Pancakes with Maple Syrup",
+        "price": 60,
+        "quantity": 2,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c430"
+      },
+      {
+        "name": "Fruit Smoothie Bowl",
+        "price": 90,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c431"
+      },
+      {
+        "name": "Smoothie",
+        "price": 60,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c432"
+      },
+      {
+        "name": "Iced Latte",
+        "price": 50,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c433"
+      },
+      {
+        "name": "Chicken Quesadilla",
+        "price": 100,
+        "quantity": 1,
+        "imageUrl": "/uploads/default.svg",
+        "_id": "69036230c2103ad77ff3c434"
+      }
+    ],
+    "status": "outForDelivery",
+    "sessionId": "cs_test_b1kyWaqUOc7mHkksn0At6T6HSEhkMUsSylnJ24bjI9wyRQ8P6rOZ7AB3sZ",
+    "createdAt": "2025-10-30T13:03:44.541Z",
+    "updatedAt": "2025-10-31T02:31:40.624Z",
+    "__v": 0
+  }
+]
